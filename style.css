@@ -1,0 +1,155 @@
+@media (max-width:600px){
+    body{
+         background-color: rgb(11, 224, 50);
+         font-size: 14px;
+
+    }
+    
+}
+@media (min-width:1025px){
+  body{
+    background-color: rgb(61, 249, 44);
+  }
+
+}
+
+
+body{
+    background: linear-gradient(250deg,rgb(42, 241, 24),rgb(6, 14, 4),rgb(70, 242, 40));
+    animation: textGradient 6s ease infinite;
+    background-size: 200% 200%;
+
+}
+@keyframes textGradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 80% 50%; }
+    100% { background-position: 10% 50%; }
+}
+
+
+.page1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 80px;
+}
+
+.main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 80vh;
+    width: 80%;
+    background: url(/used_image/background_Img.webp);
+    position: relative;
+    gap: 50px;
+    border-radius: 40px ;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+.additional{
+    width: 70%;
+    height: 10vh;
+    font-size: 20px;
+    text-align:  center;
+    padding: 20px 0px;
+    box-shadow: 0px 0px 10px 0px black;
+    border-radius: 8px;
+    backdrop-filter:blur(8px);
+    background: linear-gradient(120deg,rgb(48, 18, 218),rgb(15, 19, 18),rgb(173, 4, 4));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    background-size: 200% 200%;
+    animation: textGradient 6s ease infinite;
+    font-weight: bold;
+    font-family: "Quicksand",sans-serif;
+}
+
+@keyframes textGradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.quots{
+    font-weight: bold;
+    font-size: 60px;
+    position: relative;
+    bottom: 60px;
+    left: 100px;
+    font-family: "Quicksand",sans-serif;
+    background: linear-gradient(120deg,rgb(248, 244, 5),rgb(151, 43, 171),rgb(221, 240, 14));
+    animation: textGradient 6s ease infinite;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-size: 200% 200%;
+
+    
+}
+@keyframes textGradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.buttons{
+    height: 30px;
+    width: 70px;
+    border: 0px;
+    border-radius: 8px;
+    background: linear-gradient(110deg,rgb(113, 16, 231),rgb(224, 214, 214),rgb(95, 241, 21));
+    box-shadow: 0px 5px 1px 0px black;
+    font-family: "Quicksand",sans-serif;
+    font-weight: bold;
+    transition: transform 0.2s ease-in;
+
+
+}
+
+.buttons:hover{
+    transform: scale(0.9);
+    background: linear-gradient(90deg,black,red);
+    color: white;
+    cursor: pointer;
+}
+
+.quoted{
+    height: 100px;
+    width: 25vw;
+    backdrop-filter: blur(40px);
+    border-radius: 12px;
+   
+}
+.q1{
+     font-weight: bold;
+    font-size: 15px;
+    position: relative;
+    bottom: 120px;
+    font-family: "Quicksand",sans-serif;
+    background: linear-gradient(120deg,rgb(192, 11, 247),rgb(24, 23, 24),rgb(154, 35, 222));
+    animation: textGradient 6s ease infinite;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-size: 200% 200%;
+    text-align: center;
+
+}
+
+.footerr{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-weight: bold;
+    font-family: "Quicksand",sans-serif;
+    padding: 10px;
+    height: 10px;
+    background-color: rgb(148, 73, 222);
+    
+ 
+}
